@@ -1,0 +1,9 @@
+{
+  "job": "REPRO-FEMALE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Adult female internal reproductive tract in illustrative anteversion and anteflexion, including cervix, vagina and fornices, bilateral four-segment uterine tubes and fimbrial ports, intact ovaries with follicular relief, and paired mesometrium, mesosalpinx and mesovarium support.",
+  "openScope": "Illustrative geometry, mild teaching luminal distension and passive support poses. Donor registration, cyclic adult changes, individual ovarian follicle volume, fertility, ciliary transport, vessel/nerve branches, material-specific microstructure, clinical clearance and visitor deployment remain open. The whole 56 field does not resolve a continuous positive right isthmic path. The right route is verified on the physical whole mesh and two overlapping same-frame native 48 fields.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2"
+}

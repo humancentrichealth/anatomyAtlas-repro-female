@@ -1,0 +1,1541 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "REPRO-FEMALE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2",
+  "producer": "w74-p6-repro-female-uterus-tubes-ovaries",
+  "candidateRun": "canonical",
+  "memberKey": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+  "scope": "Adult female internal reproductive tract in illustrative anteversion and anteflexion, including cervix, vagina and fornices, bilateral four-segment uterine tubes and fimbrial ports, intact ovaries with follicular relief, and paired mesometrium, mesosalpinx and mesovarium support.",
+  "openScope": "Illustrative geometry, mild teaching luminal distension and passive support poses. Donor registration, cyclic adult changes, individual ovarian follicle volume, fertility, ciliary transport, vessel/nerve branches, material-specific microstructure, clinical clearance and visitor deployment remain open. The whole 56 field does not resolve a continuous positive right isthmic path. The right route is verified on the physical whole mesh and two overlapping same-frame native 48 fields.",
+  "canonicalFiles": {
+    "leaf": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+      "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1"
+    },
+    "field": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb",
+      "sha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58"
+    },
+    "bundle": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.hmc",
+      "sha256": "68042c9dbcac928431fde403f83363735d37ffeda04894ec9fb4e15006d0a1c3"
+    },
+    "elementVault": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\element.q42",
+      "sha256": "217b031f389bef4066a9da6aabdbea105abf4ad0f0925f034c151916be55ef1a"
+    },
+    "structureVault": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42",
+      "sha256": "69e2c82c5f88e33faafedcc1458f3c965edd794bc90bf41d7cfd2c835ae19ddc"
+    }
+  },
+  "threeViews": {
+    "front": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\front-view-assumed.png",
+      "sha256": "5a1bf1fec875603fba63c8ffb10844e92775d8ef3c2af2f83184f1241f88a820"
+    },
+    "side": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\side-view-assumed.png",
+      "sha256": "6ac88c6d7f128e3d95159a92293ee7965c00eb1677cbc0feebfe9490f707ee1b"
+    },
+    "threeQuarter": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "sha256": "8a72655a7f080d90bb530737660fae52553887e55aaaf873f4d33f0896ad2d28"
+    }
+  },
+  "strictHmc": {
+    "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\strict\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.hmc",
+    "sha256": "68042c9dbcac928431fde403f83363735d37ffeda04894ec9fb4e15006d0a1c3"
+  },
+  "reopenMatch": true,
+  "selection": {
+    "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\selection.json",
+    "sha256": "c70845f294aedbc1898e35cdb70d6754f8b374f3011b18ad46583226467a791c"
+  },
+  "nativeLeaf": {
+    "vertices": 54762,
+    "triangles": 109848,
+    "joints": 12,
+    "innerSdfbSha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58",
+    "holoSha256": "be696100404f7f12f5c0b2e89ca018bbc1e198e4cb4bc907e9afb35d72d8cd32",
+    "cbldSha256": "0c28187d0748b1557a57369f4577bf3646435c5034d7fa14f97b8171792a2b84"
+  },
+  "nativeBundle": {
+    "memberCount": 108,
+    "verifiedMemberBytes": 26182325,
+    "leafMember": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+    "fieldMember": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb"
+  },
+  "sections": {
+    "outputs/sections/axial-uterine-fundus-tubal-ostia.json": {
+      "member": "outputs/sections/axial-uterine-fundus-tubal-ostia.json",
+      "memberSha256": "9f66e3f7279bcb07cb1203e3a26d03a9bc55842ed1af53141f6483868f3f8726",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.027
+      ],
+      "sourceSha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1",
+      "sourceMember": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+      "wallTriangles": 2404,
+      "lumenTriangles": 312,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 132447
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 7212
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#technical-exterior",
+          "surface_region": 2,
+          "index_count": 936
+        }
+      ]
+    },
+    "outputs/sections/coronal-uterus-fallopian-tubes-ovaries.json": {
+      "member": "outputs/sections/coronal-uterus-fallopian-tubes-ovaries.json",
+      "memberSha256": "c3511b856cb6f2db7f6e848d7658cad2cc7135d241a3dad350c0b3bad9e95b4d",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.026
+      ],
+      "sourceSha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1",
+      "sourceMember": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+      "wallTriangles": 1832,
+      "lumenTriangles": 94,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 101829
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 5496
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#technical-exterior",
+          "surface_region": 2,
+          "index_count": 282
+        }
+      ]
+    },
+    "outputs/sections/midsagittal-uterocervical-vaginal-fornix.json": {
+      "member": "outputs/sections/midsagittal-uterocervical-vaginal-fornix.json",
+      "memberSha256": "fe242c1d583ddcde28c91c2e6316504fda2d6bcde317a9d823814041cf2b036f",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sourceSha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1",
+      "sourceMember": "outputs/female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+      "wallTriangles": 4724,
+      "lumenTriangles": 0,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 78630
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 14172
+        }
+      ]
+    },
+    "outputs/sections/offset-axial-endocervical-lumen.json": {
+      "member": "outputs/sections/offset-axial-endocervical-lumen.json",
+      "memberSha256": "fe3013e4976b33b231cee86d03f069f22a5aa929b1f747c5a422115c1b3a7306",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.009
+      ],
+      "sourceSha256": "4ff38f26a49c774ec03eb98379fb9057bde9537de2972b4c8ad9baaede432e57",
+      "sourceMember": "outputs/registered-uterocervicovaginal-tract.10d",
+      "wallTriangles": 1776,
+      "lumenTriangles": 66,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 87963
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 5328
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+          "surface_region": 2,
+          "index_count": 198
+        }
+      ]
+    },
+    "outputs/sections/offset-axial-endometrial-lumen-body.json": {
+      "member": "outputs/sections/offset-axial-endometrial-lumen-body.json",
+      "memberSha256": "30dd0dd647d2e2921b89e985593b81ae1bf85215db78bd7acedbaccb20f6baa7",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.0205
+      ],
+      "sourceSha256": "4ff38f26a49c774ec03eb98379fb9057bde9537de2972b4c8ad9baaede432e57",
+      "sourceMember": "outputs/registered-uterocervicovaginal-tract.10d",
+      "wallTriangles": 4482,
+      "lumenTriangles": 478,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 128439
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 13446
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+          "surface_region": 2,
+          "index_count": 1434
+        }
+      ]
+    },
+    "outputs/sections/offset-axial-vaginal-lumen.json": {
+      "member": "outputs/sections/offset-axial-vaginal-lumen.json",
+      "memberSha256": "ea2ad17c5eef9828ddc643534bf515aa1fadfcea408b035ad4fb8cbfc50ecc15",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.061
+      ],
+      "sourceSha256": "ea98822d9d277017d4d4f2a9e8ae543daf993ff74e3b43a25ff63b16fe2584fa",
+      "sourceMember": "outputs/registered-vaginal-canal-wall.10d",
+      "wallTriangles": 3260,
+      "lumenTriangles": 4076,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 125007
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 9780
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+          "surface_region": 2,
+          "index_count": 12228
+        }
+      ]
+    },
+    "outputs/sections/offset-sagittal-left-ampullary-cross-section.json": {
+      "member": "outputs/sections/offset-sagittal-left-ampullary-cross-section.json",
+      "memberSha256": "f5fb61d65d5ff523867307791c2a673eb486595bd31c2beef80765b18a1b7bf2",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        -0.065
+      ],
+      "sourceSha256": "d51172d246af90de7b4d94b317eb8969b9c5b0dfc80ef1aaeba1ca8b1232530b",
+      "sourceMember": "outputs/registered-left-ampullary-wall.10d",
+      "wallTriangles": 1734,
+      "lumenTriangles": 1174,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 40827
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 5202
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#bilateral-fallopian-ampullary-tubal-lumen",
+          "surface_region": 2,
+          "index_count": 3522
+        }
+      ]
+    },
+    "outputs/sections/offset-sagittal-right-ampullary-cross-section.json": {
+      "member": "outputs/sections/offset-sagittal-right-ampullary-cross-section.json",
+      "memberSha256": "f33b3f59735281aeec2ae2282f29aaa21d02859601632049a09ff965a9cead3c",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.06355
+      ],
+      "sourceSha256": "eac97be2ec2d7e6e7512318b666c01417173feef7dfb9129066803de63b5f7b9",
+      "sourceMember": "outputs/registered-right-ampullary-wall.10d",
+      "wallTriangles": 1598,
+      "lumenTriangles": 1148,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 0,
+          "index_count": 68337
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterotubal-tissue",
+          "surface_region": 1,
+          "index_count": 4794
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#bilateral-fallopian-ampullary-tubal-lumen",
+          "surface_region": 2,
+          "index_count": 3444
+        }
+      ]
+    }
+  },
+  "targetQualifications": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "sections": {
+      "coronal-uterus-fallopian-tubes-ovaries": {
+        "fullRegistrationComparison": null,
+        "member": "outputs/sections/coronal-uterus-fallopian-tubes-ovaries.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\coronal-uterus-fallopian-tubes-ovaries.json",
+          "sha256": "c3511b856cb6f2db7f6e848d7658cad2cc7135d241a3dad350c0b3bad9e95b4d"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+          "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb",
+          "sha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58"
+        },
+        "fieldResolution": [
+          56,
+          56,
+          56
+        ],
+        "gridSpacingM": [
+          0.003827700624242425,
+          0.002672644564881921,
+          0.001653776504099369
+        ],
+        "sourceScope": "whole",
+        "plane": [
+          0,
+          0,
+          1,
+          -0.026
+        ],
+        "wallTriangles": 1832,
+        "rawLumenTriangles": 94,
+        "namedTargetCandidateTriangles": 0,
+        "namedTargetIri": null,
+        "genuineLumenTriangles": 0,
+        "nativeCapReplay": [],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 9,
+          "cavities": [
+            {
+              "centroidM": [
+                -1.3251746586138347e-05,
+                0.019706222931837054,
+                0.026
+              ],
+              "areaMm2": 93.95086237070001
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                -0.09299265628167337,
+                0.009260548201931264,
+                0.026
+              ],
+              "areaMm2": 32.319199253600004
+            },
+            {
+              "centroidM": [
+                -0.08108855013822786,
+                -0.001794359234950794,
+                0.026
+              ],
+              "areaMm2": 282.1732959359
+            },
+            {
+              "centroidM": [
+                -0.05543304080324677,
+                0.013776489691627761,
+                0.026
+              ],
+              "areaMm2": 128.44296105105
+            },
+            {
+              "centroidM": [
+                2.3943016072032156e-06,
+                0.020530607064834516,
+                0.026
+              ],
+              "areaMm2": 948.385291252
+            },
+            {
+              "centroidM": [
+                0.05592669563022483,
+                0.013741872777527545,
+                0.026
+              ],
+              "areaMm2": 132.38287098770002
+            },
+            {
+              "centroidM": [
+                0.08526631004705144,
+                0.000495141948490548,
+                0.026
+              ],
+              "areaMm2": 247.21887837235002
+            },
+            {
+              "centroidM": [
+                0.0914723082453784,
+                0.017024557793037635,
+                0.026
+              ],
+              "areaMm2": 56.0935275259
+            },
+            {
+              "centroidM": [
+                0.09129694291352641,
+                0.009920426276628036,
+                0.026
+              ],
+              "areaMm2": 3.16789307675
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [],
+        "registration": "Actual whole native leaf neutral tissue control."
+      },
+      "midsagittal-uterocervical-vaginal-fornix": {
+        "fullRegistrationComparison": null,
+        "member": "outputs/sections/midsagittal-uterocervical-vaginal-fornix.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\midsagittal-uterocervical-vaginal-fornix.json",
+          "sha256": "fe242c1d583ddcde28c91c2e6316504fda2d6bcde317a9d823814041cf2b036f"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+          "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb",
+          "sha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58"
+        },
+        "fieldResolution": [
+          56,
+          56,
+          56
+        ],
+        "gridSpacingM": [
+          0.003827700624242425,
+          0.002672644564881921,
+          0.001653776504099369
+        ],
+        "sourceScope": "whole",
+        "plane": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "wallTriangles": 4724,
+        "rawLumenTriangles": 0,
+        "namedTargetCandidateTriangles": 0,
+        "namedTargetIri": null,
+        "genuineLumenTriangles": 0,
+        "nativeCapReplay": [],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 1,
+          "cavities": [],
+          "outer": [
+            {
+              "centroidM": [
+                -0.0,
+                -0.0028393656572054714,
+                0.010615935376606994
+              ],
+              "areaMm2": 2003.58087244335
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [],
+        "registration": "Actual whole native leaf neutral tissue control."
+      },
+      "axial-uterine-fundus-tubal-ostia": {
+        "fullRegistrationComparison": null,
+        "member": "outputs/sections/axial-uterine-fundus-tubal-ostia.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\axial-uterine-fundus-tubal-ostia.json",
+          "sha256": "9f66e3f7279bcb07cb1203e3a26d03a9bc55842ed1af53141f6483868f3f8726"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+          "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\whole\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb",
+          "sha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58"
+        },
+        "fieldResolution": [
+          56,
+          56,
+          56
+        ],
+        "gridSpacingM": [
+          0.003827700624242425,
+          0.002672644564881921,
+          0.001653776504099369
+        ],
+        "sourceScope": "whole",
+        "plane": [
+          0,
+          1,
+          0,
+          -0.027
+        ],
+        "wallTriangles": 2404,
+        "rawLumenTriangles": 312,
+        "namedTargetCandidateTriangles": 0,
+        "namedTargetIri": null,
+        "genuineLumenTriangles": 0,
+        "nativeCapReplay": [],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 14,
+          "cavities": [
+            {
+              "centroidM": [
+                -0.07121623339946519,
+                0.027,
+                0.04053546154481663
+              ],
+              "areaMm2": 0.38723460595000003
+            },
+            {
+              "centroidM": [
+                0.06617238258623527,
+                0.027,
+                0.04317070902065165
+              ],
+              "areaMm2": 0.00365002215
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                -0.06498106049344467,
+                0.027,
+                0.040093925670845264
+              ],
+              "areaMm2": 90.65186480335001
+            },
+            {
+              "centroidM": [
+                -0.06797833282182442,
+                0.027,
+                0.03938601841062116
+              ],
+              "areaMm2": 0.12680707830000001
+            },
+            {
+              "centroidM": [
+                -0.0655202500019904,
+                0.027,
+                0.042857912376528244
+              ],
+              "areaMm2": 0.1175326372
+            },
+            {
+              "centroidM": [
+                -0.061102978517988564,
+                0.027,
+                0.03936184379243884
+              ],
+              "areaMm2": 0.3218372567
+            },
+            {
+              "centroidM": [
+                -0.053581940862507935,
+                0.027,
+                0.0428260090207021
+              ],
+              "areaMm2": 2.83920607235
+            },
+            {
+              "centroidM": [
+                -0.05079357082171623,
+                0.027,
+                0.041501365016522296
+              ],
+              "areaMm2": 0.49975169625000004
+            },
+            {
+              "centroidM": [
+                -0.04826199169395637,
+                0.027,
+                0.041504733348245636
+              ],
+              "areaMm2": 1.9182134236000001
+            },
+            {
+              "centroidM": [
+                -0.04370151023341481,
+                0.027,
+                0.038168667792949466
+              ],
+              "areaMm2": 4.97740786515
+            },
+            {
+              "centroidM": [
+                -0.044706514909499215,
+                0.027,
+                0.04019757972766665
+              ],
+              "areaMm2": 0.47132811005
+            },
+            {
+              "centroidM": [
+                0.005715517502521664,
+                0.027,
+                0.04438901780099037
+              ],
+              "areaMm2": 714.52800944745
+            },
+            {
+              "centroidM": [
+                0.007395943843980346,
+                0.027,
+                0.02919704964168409
+              ],
+              "areaMm2": 777.7850446262
+            },
+            {
+              "centroidM": [
+                0.07838478640593968,
+                0.027,
+                0.040082184407613
+              ],
+              "areaMm2": 3.4039912905
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [],
+        "registration": "Actual whole native leaf neutral tissue control."
+      },
+      "offset-axial-endometrial-lumen-body": {
+        "fullRegistrationComparison": {
+          "wholeContour": {
+            "centroidM": [
+              9.156618499539674e-07,
+              0.0205,
+              0.027256613337540304
+            ],
+            "areaMm2": 136.6304895527
+          },
+          "absoluteAreaDifferenceMm2": 3.6082201188000056,
+          "centroidOffsetMm": 0.007821415824908612
+        },
+        "member": "outputs/sections/offset-axial-endometrial-lumen-body.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\offset-axial-endometrial-lumen-body.json",
+          "sha256": "30dd0dd647d2e2921b89e985593b81ae1bf85215db78bd7acedbaccb20f6baa7"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\uterine\\export\\registered-uterocervicovaginal-tract.10d",
+          "sha256": "4ff38f26a49c774ec03eb98379fb9057bde9537de2972b4c8ad9baaede432e57"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\uterine\\export\\registered-uterocervicovaginal-tract.sdfb",
+          "sha256": "eaaf69a01a55a5587056ea403cfd257c7452437841767d3f5c885f128c3d2882"
+        },
+        "fieldResolution": [
+          48,
+          48,
+          48
+        ],
+        "gridSpacingM": [
+          0.0013372846879065037,
+          0.0031263562850654125,
+          0.0019377422286197543
+        ],
+        "sourceScope": "uterine",
+        "plane": [
+          0,
+          1,
+          0,
+          -0.0205
+        ],
+        "wallTriangles": 4482,
+        "rawLumenTriangles": 478,
+        "namedTargetCandidateTriangles": 478,
+        "namedTargetIri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+        "genuineLumenTriangles": 478,
+        "nativeCapReplay": [
+          {
+            "triangles": 478,
+            "exactContourCentroids": 478,
+            "areaMm2": 112.31253431675252
+          }
+        ],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 2,
+          "cavities": [
+            {
+              "centroidM": [
+                6.299987534906214e-06,
+                0.0205,
+                0.02725094027994986
+              ],
+              "areaMm2": 140.2387096715
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                9.699230152682094e-07,
+                0.0205,
+                0.027230013553091292
+              ],
+              "areaMm2": 1421.7421606455
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [
+          {
+            "positiveCentroidClearanceMm": 0.4299479139870161,
+            "centroidM": [
+              6.299987534906214e-06,
+              0.0205,
+              0.02725094027994986
+            ],
+            "areaMm2": 140.2387096715
+          }
+        ],
+        "registration": "Local field uses the same authored continuous anatomy functions and exact metric frame, with a finite regional crop clear of the section plane."
+      },
+      "offset-axial-endocervical-lumen": {
+        "fullRegistrationComparison": {
+          "wholeContour": {
+            "centroidM": [
+              -1.2797495212923682e-05,
+              -0.009,
+              -0.00594204791356184
+            ],
+            "areaMm2": 11.2422033847
+          },
+          "absoluteAreaDifferenceMm2": 0.60156313365,
+          "centroidOffsetMm": 0.03206452126986609
+        },
+        "member": "outputs/sections/offset-axial-endocervical-lumen.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\offset-axial-endocervical-lumen.json",
+          "sha256": "fe3013e4976b33b231cee86d03f069f22a5aa929b1f747c5a422115c1b3a7306"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\uterine\\export\\registered-uterocervicovaginal-tract.10d",
+          "sha256": "4ff38f26a49c774ec03eb98379fb9057bde9537de2972b4c8ad9baaede432e57"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\uterine\\export\\registered-uterocervicovaginal-tract.sdfb",
+          "sha256": "eaaf69a01a55a5587056ea403cfd257c7452437841767d3f5c885f128c3d2882"
+        },
+        "fieldResolution": [
+          48,
+          48,
+          48
+        ],
+        "gridSpacingM": [
+          0.0013372846879065037,
+          0.0031263562850654125,
+          0.0019377422286197543
+        ],
+        "sourceScope": "uterine",
+        "plane": [
+          0,
+          1,
+          0,
+          0.009
+        ],
+        "wallTriangles": 1776,
+        "rawLumenTriangles": 66,
+        "namedTargetCandidateTriangles": 66,
+        "namedTargetIri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+        "genuineLumenTriangles": 66,
+        "nativeCapReplay": [
+          {
+            "triangles": 66,
+            "exactContourCentroids": 66,
+            "areaMm2": 9.773096245032153
+          }
+        ],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 2,
+          "cavities": [
+            {
+              "centroidM": [
+                6.126063674387977e-06,
+                -0.009,
+                -0.005967932898462437
+              ],
+              "areaMm2": 11.84376651835
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                -6.76931053130514e-07,
+                -0.009,
+                -0.005742197552454293
+              ],
+              "areaMm2": 518.3175857701
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [
+          {
+            "positiveCentroidClearanceMm": 0.6120739023966421,
+            "centroidM": [
+              6.126063674387977e-06,
+              -0.009,
+              -0.005967932898462437
+            ],
+            "areaMm2": 11.84376651835
+          }
+        ],
+        "registration": "Local field uses the same authored continuous anatomy functions and exact metric frame, with a finite regional crop clear of the section plane."
+      },
+      "offset-axial-vaginal-lumen": {
+        "fullRegistrationComparison": null,
+        "member": "outputs/sections/offset-axial-vaginal-lumen.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\offset-axial-vaginal-lumen.json",
+          "sha256": "ea2ad17c5eef9828ddc643534bf515aa1fadfcea408b035ad4fb8cbfc50ecc15"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\route-vaginal\\export\\registered-vaginal-canal-wall.10d",
+          "sha256": "ea98822d9d277017d4d4f2a9e8ae543daf993ff74e3b43a25ff63b16fe2584fa"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\route-vaginal\\export\\registered-vaginal-canal-wall.sdfb",
+          "sha256": "17bdb8ddcd7b2ceb82d9936280fd277944bd911fd3b9536819ac3fc804b5423c"
+        },
+        "fieldResolution": [
+          48,
+          48,
+          48
+        ],
+        "gridSpacingM": [
+          0.0009466300834901631,
+          0.0013404387282207608,
+          0.0005836422787979245
+        ],
+        "sourceScope": "route-vaginal",
+        "plane": [
+          0,
+          1,
+          0,
+          0.061
+        ],
+        "wallTriangles": 3260,
+        "rawLumenTriangles": 4076,
+        "namedTargetCandidateTriangles": 4076,
+        "namedTargetIri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#uterine-endometrial-endocervical-vaginal-lumen",
+        "genuineLumenTriangles": 4076,
+        "nativeCapReplay": [
+          {
+            "triangles": 4076,
+            "exactContourCentroids": 4076,
+            "areaMm2": 261.7658569321398
+          }
+        ],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 2,
+          "cavities": [
+            {
+              "centroidM": [
+                -6.138832510463387e-07,
+                -0.061,
+                -0.013104185117403468
+              ],
+              "areaMm2": 262.01720080850004
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                2.372719011950063e-07,
+                -0.061,
+                -0.012998543741596959
+              ],
+              "areaMm2": 444.59649153835
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [
+          {
+            "positiveCentroidClearanceMm": 5.361754727232437,
+            "centroidM": [
+              -6.138832510463387e-07,
+              -0.061,
+              -0.013104185117403468
+            ],
+            "areaMm2": 262.01720080850004
+          }
+        ],
+        "registration": "Local field uses the same authored continuous anatomy functions and exact metric frame, with a finite regional crop clear of the section plane."
+      },
+      "offset-sagittal-left-ampullary-cross-section": {
+        "fullRegistrationComparison": {
+          "wholeContour": {
+            "centroidM": [
+              0.065,
+              0.026825175597343827,
+              0.039288410486332415
+            ],
+            "areaMm2": 38.991785851100005
+          },
+          "absoluteAreaDifferenceMm2": 0.11394461605000572,
+          "centroidOffsetMm": 0.08220376959051438
+        },
+        "member": "outputs/sections/offset-sagittal-left-ampullary-cross-section.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\offset-sagittal-left-ampullary-cross-section.json",
+          "sha256": "f5fb61d65d5ff523867307791c2a673eb486595bd31c2beef80765b18a1b7bf2"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\tube-left\\export\\registered-left-ampullary-wall.10d",
+          "sha256": "d51172d246af90de7b4d94b317eb8969b9c5b0dfc80ef1aaeba1ca8b1232530b"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\tube-left\\export\\registered-left-ampullary-wall.sdfb",
+          "sha256": "076711ed8e1ead61a38559c010cf5482a0f4b8247b9e5003fa4879599928b663"
+        },
+        "fieldResolution": [
+          48,
+          48,
+          48
+        ],
+        "gridSpacingM": [
+          0.0009021408623084426,
+          0.0005614695837721229,
+          0.000535342434886843
+        ],
+        "sourceScope": "tube-left",
+        "plane": [
+          1,
+          0,
+          0,
+          -0.065
+        ],
+        "wallTriangles": 1734,
+        "rawLumenTriangles": 1174,
+        "namedTargetCandidateTriangles": 1174,
+        "namedTargetIri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#bilateral-fallopian-ampullary-tubal-lumen",
+        "genuineLumenTriangles": 1174,
+        "nativeCapReplay": [
+          {
+            "triangles": 1174,
+            "exactContourCentroids": 1174,
+            "areaMm2": 38.49976450433445
+          }
+        ],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 2,
+          "cavities": [
+            {
+              "centroidM": [
+                0.065,
+                0.026866899536738827,
+                0.039359238253601
+              ],
+              "areaMm2": 38.87784123505
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                0.065,
+                0.02684686457989353,
+                0.03933081900717497
+              ],
+              "areaMm2": 91.3971843668
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [
+          {
+            "positiveCentroidClearanceMm": 3.2066725694922757,
+            "centroidM": [
+              0.065,
+              0.026866899536738827,
+              0.039359238253601
+            ],
+            "areaMm2": 38.87784123505
+          }
+        ],
+        "registration": "Local field uses the same authored continuous anatomy functions and exact metric frame, with a finite regional crop clear of the section plane."
+      },
+      "offset-sagittal-right-ampullary-cross-section": {
+        "fullRegistrationComparison": {
+          "wholeContour": {
+            "centroidM": [
+              -0.06355,
+              0.024522440282947748,
+              0.04123252518418507
+            ],
+            "areaMm2": 35.4213800535
+          },
+          "absoluteAreaDifferenceMm2": 0.5295313662000041,
+          "centroidOffsetMm": 0.06967604696578546
+        },
+        "member": "outputs/sections/offset-sagittal-right-ampullary-cross-section.json",
+        "descriptor": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\sections\\export\\sections\\offset-sagittal-right-ampullary-cross-section.json",
+          "sha256": "f33b3f59735281aeec2ae2282f29aaa21d02859601632049a09ff965a9cead3c"
+        },
+        "source": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\tube-right\\export\\registered-right-ampullary-wall.10d",
+          "sha256": "eac97be2ec2d7e6e7512318b666c01417173feef7dfb9129066803de63b5f7b9"
+        },
+        "field": {
+          "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\fields\\tube-right\\export\\registered-right-ampullary-wall.sdfb",
+          "sha256": "502b1ebd19f6f265b0f8a6fef22db8970ea5000503958d0b7c7141e40efe0017"
+        },
+        "fieldResolution": [
+          48,
+          48,
+          48
+        ],
+        "gridSpacingM": [
+          0.0008744812803342938,
+          0.0005483738495968282,
+          0.0005003357655368745
+        ],
+        "sourceScope": "tube-right",
+        "plane": [
+          1,
+          0,
+          0,
+          0.06355
+        ],
+        "wallTriangles": 1598,
+        "rawLumenTriangles": 1148,
+        "namedTargetCandidateTriangles": 1148,
+        "namedTargetIri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2:r2#bilateral-fallopian-ampullary-tubal-lumen",
+        "genuineLumenTriangles": 1148,
+        "nativeCapReplay": [
+          {
+            "triangles": 1148,
+            "exactContourCentroids": 1148,
+            "areaMm2": 34.688043596889905
+          }
+        ],
+        "exactMeshContours": {
+          "openVertices": 0,
+          "wallAndCavityContourCount": 2,
+          "cavities": [
+            {
+              "centroidM": [
+                -0.06355,
+                0.024467370255067625,
+                0.04118983978211292
+              ],
+              "areaMm2": 34.8918486873
+            }
+          ],
+          "outer": [
+            {
+              "centroidM": [
+                -0.06355,
+                0.02444783750673314,
+                0.041170348247753535
+              ],
+              "areaMm2": 78.4129739371
+            }
+          ]
+        },
+        "verifiedPositivePhysicalContour": [
+          {
+            "positiveCentroidClearanceMm": 3.0218177111572055,
+            "centroidM": [
+              -0.06355,
+              0.024467370255067625,
+              0.04118983978211292
+            ],
+            "areaMm2": 34.8918486873
+          }
+        ],
+        "registration": "Local field uses the same authored continuous anatomy functions and exact metric frame, with a finite regional crop clear of the section plane."
+      }
+    },
+    "meaning": "Contour areas from exact native triangle surfaces and signed centres. Distinct eligible cavity source per uterine tract and each bilateral ampullary target."
+  },
+  "artifacts": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.10d",
+      "sha256": "96d32fe4cf8b28ca3d666f948d1caa85d804277bd593cd966cb062da3a4158b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.sdfb",
+      "sha256": "89d9b0412511239cb2a1eb400bd3423a388ed20ff7f79fb08e38c8b14ecfbe58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.hmc",
+      "sha256": "68042c9dbcac928431fde403f83363735d37ffeda04894ec9fb4e15006d0a1c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\element.q42",
+      "sha256": "217b031f389bef4066a9da6aabdbea105abf4ad0f0925f034c151916be55ef1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42",
+      "sha256": "69e2c82c5f88e33faafedcc1458f3c965edd794bc90bf41d7cfd2c835ae19ddc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\front-view-assumed.png",
+      "sha256": "5a1bf1fec875603fba63c8ffb10844e92775d8ef3c2af2f83184f1241f88a820"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\side-view-assumed.png",
+      "sha256": "6ac88c6d7f128e3d95159a92293ee7965c00eb1677cbc0feebfe9490f707ee1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "sha256": "8a72655a7f080d90bb530737660fae52553887e55aaaf873f4d33f0896ad2d28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\native-model-validation.json",
+      "sha256": "fd4e98ebe6e04e4b756d660f38a5248455a60620d7b494cc825ee0ab43599ecf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\model-parameter-ledger.json",
+      "sha256": "114d4f4b8d4c8c01d5699e14fb62f050fea3615bccd71cacec78376e21b8ba6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\native-route-verification.json",
+      "sha256": "18d71269fcc0ad52fcf6e1636902547bb0248da147877e9ddba12c47ef4a2a88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\native-section-qualification.json",
+      "sha256": "cc3c1da05fa4526e836c6263edffa60f2b63766ad33daf6a848b1f7c6a5f8004"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\anatomic-landmark-qualification.json",
+      "sha256": "08edeaa2641aabda52bcb057daa3c7eee148da80be3c8299192571166bfa211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\registered-local-route-verification.json",
+      "sha256": "f6101969d8689ba1d3bfdb6bdda2414632e6c443ee5dd0b8ed825e78c23f0ec1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\native-motion-geometry-replay.json",
+      "sha256": "2581d0518d9604bfe4ebcafd23d26c43c88ae4985e1d93b7eb25b7f0b39f1f65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\native-cap-plane-search.json",
+      "sha256": "a4df3d1dcc80a244888bd94a6fce466704082c054625df608a4d0aa03c592bda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\whole-right-signed-detour-control.json",
+      "sha256": "e7d8cab25efb5e95d60853e47250a5252ccdabf12106a82790d430c65b7f4ab5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\tubal-local-overlap-verification.json",
+      "sha256": "e4d4b8346469040af31cf5abcff9cb0df68a90a61051e7697aea28f939bcafdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\preview\\review-receipt.json",
+      "sha256": "8c3a27263235a9f536ad0d8d9d08e6c946b104f423995e62c98cad6bd9bfc0c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\motion-final\\suspension-motion-receipt.json",
+      "sha256": "940947b86651cf34f83691c4274158a00b16a87785e65897931d49bad3f2c69a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\selection.json",
+      "sha256": "c70845f294aedbc1898e35cdb70d6754f8b374f3011b18ad46583226467a791c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\strict\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.hmc",
+      "sha256": "68042c9dbcac928431fde403f83363735d37ffeda04894ec9fb4e15006d0a1c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native-a\\quantized-route-rehearsal.json",
+      "sha256": "6a54af307af6282df56f5bd1df5cd1cab4263b4350643cef8bdc0187ae51a799"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\geometry-b\\analytic-route-anchors.json",
+      "sha256": "4f771c27943db914df8f45cc97985ba046230fb8d6f9564f5ec3ee2830cd018c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\anatomy_measure.py",
+      "sha256": "68a2290e50b40c9e7d5a8a3deddd69be47bf9fb7cb25d8b0b0f444a1ced95db0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\author.py",
+      "sha256": "38cd21ed8a856a95ca3bb8302453112d8a5e35bb8fbed1cddd02acff13e38473"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\cap_replay.py",
+      "sha256": "05cef64b1a5f107d73629d6093f118fdd3582cc88c8e9028047e46bb3eefdb50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\finish.py",
+      "sha256": "8f1a083f12ed8ff853d6ea02e2a727852ceb300e3811ea48071b92287a34e916"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\mesh.py",
+      "sha256": "7c771970489cfb205ed038a71c2533f654d376b40f00112fc8ee21b2d3033d2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\motion.py",
+      "sha256": "c2f619a8b07d8a136aa728e0909f9c4ba4523738812f76fa22cffe9cc55049d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\native_motion_replay.py",
+      "sha256": "fc690a618b68bf077f38fd6856e983d33eb9cd2af50c6449754838735a03fa5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\positive_path.py",
+      "sha256": "7245831ef3ac78a9c3c832826c0258c6a8c2f9092841deb414aa8594bfc62814"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\qualify_sections.py",
+      "sha256": "0a85867fc87e633aa688c8e27bafd5eca52a9769f5dc761d93d6ed94c2a306ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\regional_routes.py",
+      "sha256": "0685364d9ba7615778b7a1bf1cabbbf88c22019f6e70b4fed8d41cac4d9640d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\route_verify.py",
+      "sha256": "25fad1cac514f2ec7876cade62e109d1e0f4d2c8fa225c68655136397f42d58b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\semantics.py",
+      "sha256": "6f03a8745d968b6f02470ef603bdeba77dabacc14050345a9c9b9a0de3e79563"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\geometry.mjs",
+      "sha256": "3a2ae60c6b5c07edd285e5e12eb8799afa7b5c89344ea8b4bc94938d0377624d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\element.n3",
+      "sha256": "0f587664c10635c3f8ee35d03e677a9c8e74fc552a0a02a5991904562fdebb94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\element.shacl.ttl",
+      "sha256": "6dd25c7ab0e88327556ced90242689035e027b6fb638d635074735c8e222749f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\element.shex",
+      "sha256": "b5c046e3698f5d2e237bdf72c6bf4241b8a4a2ecfb1f247bca906254621adb77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\manifest.q42.yaml",
+      "sha256": "e79e9e8e81df9564ba189433c413ab5de690a94e678ff7dc572739506cac1327"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-left-ampullary-wall.10d",
+      "sha256": "d51172d246af90de7b4d94b317eb8969b9c5b0dfc80ef1aaeba1ca8b1232530b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-left-ampullary-wall.sdfb",
+      "sha256": "076711ed8e1ead61a38559c010cf5482a0f4b8247b9e5003fa4879599928b663"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-right-ampullary-wall.10d",
+      "sha256": "eac97be2ec2d7e6e7512318b666c01417173feef7dfb9129066803de63b5f7b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-right-ampullary-wall.sdfb",
+      "sha256": "502b1ebd19f6f265b0f8a6fef22db8970ea5000503958d0b7c7141e40efe0017"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-uterocervicovaginal-tract.10d",
+      "sha256": "4ff38f26a49c774ec03eb98379fb9057bde9537de2972b4c8ad9baaede432e57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-uterocervicovaginal-tract.sdfb",
+      "sha256": "eaaf69a01a55a5587056ea403cfd257c7452437841767d3f5c885f128c3d2882"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-vaginal-canal-wall.10d",
+      "sha256": "ea98822d9d277017d4d4f2a9e8ae543daf993ff74e3b43a25ff63b16fe2584fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\registered-vaginal-canal-wall.sdfb",
+      "sha256": "17bdb8ddcd7b2ceb82d9936280fd277944bd911fd3b9536819ac3fc804b5423c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\rules.n3",
+      "sha256": "0b6d5b3e65795eac1a4dcc75638996165ce9dc7e7a5a8b3ab65cbaf5974cb955"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\analytic-profile.mjs",
+      "sha256": "3a2ae60c6b5c07edd285e5e12eb8799afa7b5c89344ea8b4bc94938d0377624d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\registered-sections.vibe",
+      "sha256": "2406d0987eaa489ae72a6752cfe99eb635d36098f86117c00c205e0d36e58acc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\route-vaginal.vibe",
+      "sha256": "416be17d94c191c5e6d82debd8628fd11e2e226758d37629d46ff8ce038881b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\tube-left.vibe",
+      "sha256": "9b1e42250f1992b6781a79c9e4dc211ca78c2b08686f285b5602f5f70026efe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\tube-right.vibe",
+      "sha256": "8fb67a3d7c39d407a14adb2c2aefef41cab430280165faee37b5f4b05723c6a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\uterine.vibe",
+      "sha256": "074cd43af00b59fcc1f047b82544f6bad3a6f8ecc389451bc411c98af1ef90dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\authoring\\whole.vibe",
+      "sha256": "d2376852b2c7d198402c94b9de4722ab43877057b860971547dc9d73a9d7d73c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\anatomic-landmark-qualification.json",
+      "sha256": "08edeaa2641aabda52bcb057daa3c7eee148da80be3c8299192571166bfa211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\native-cap-plane-search.json",
+      "sha256": "a4df3d1dcc80a244888bd94a6fce466704082c054625df608a4d0aa03c592bda"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\native-motion-geometry-replay.json",
+      "sha256": "2581d0518d9604bfe4ebcafd23d26c43c88ae4985e1d93b7eb25b7f0b39f1f65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\native-route-verification.json",
+      "sha256": "18d71269fcc0ad52fcf6e1636902547bb0248da147877e9ddba12c47ef4a2a88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\native-section-qualification.json",
+      "sha256": "cc3c1da05fa4526e836c6263edffa60f2b63766ad33daf6a848b1f7c6a5f8004"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\registered-local-route-verification.json",
+      "sha256": "f6101969d8689ba1d3bfdb6bdda2414632e6c443ee5dd0b8ed825e78c23f0ec1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\suspension-motion-receipt.json",
+      "sha256": "940947b86651cf34f83691c4274158a00b16a87785e65897931d49bad3f2c69a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\tubal-local-overlap-verification.json",
+      "sha256": "e4d4b8346469040af31cf5abcff9cb0df68a90a61051e7697aea28f939bcafdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\evidence\\whole-right-signed-detour-control.json",
+      "sha256": "e7d8cab25efb5e95d60853e47250a5252ccdabf12106a82790d430c65b7f4ab5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\motion\\anterior-suspension-plus-archetype.10d",
+      "sha256": "7fece7fb0ebaf90b31873043d9c50446e95ff0deba8b29d428d1eed66d443b2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\motion\\posterior-suspension-minus-archetype.10d",
+      "sha256": "8057ceb6e5810c858f6202d5fe482a5a894c1ff8568b550f37752c9fc0fa6a0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-cervix.10d",
+      "sha256": "c069733b2545cc4969e2f86c1134abb0d6ee2ca5af8b0300ce4c2a9db0ac3cd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-cervix.sdfb",
+      "sha256": "3b15069e2ac123df8d12e2e2c2da5fdb202ea2e1aaecb761262aae9403649bd6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-distal-left.10d",
+      "sha256": "c20a6dcea56381fcd478318d1824b68f826e00b2336ba9976536395051fe58b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-distal-left.sdfb",
+      "sha256": "5ad52f990f9709858a1e68985fcd04dbe5ff0944fe9a8b92135f4875333c7251"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-distal-right.10d",
+      "sha256": "c5a8e482159fc5dd93e30ccfaeeab0dc06c59019528ba55e7ab0a46c4217f878"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-distal-right.sdfb",
+      "sha256": "f20e104c2a911f23b9d3073dc191960461c0e1b0473f8f03b6e62c96292ac507"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-ostia-left.10d",
+      "sha256": "1e241a07ec0fa4b564e99046ae0d94fd69db21faecbed22db41f8fc950ed5ffc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-ostia-left.sdfb",
+      "sha256": "866f7a1974425bfef32067132adeb8e22b0a89ee305c3d622464418c164d9b5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-ostia-right.10d",
+      "sha256": "64c1d1fa388e1137a547be5b561c20a5c3f1faa5a9f415d583dfdaba1bc24f12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\route\\route-ostia-right.sdfb",
+      "sha256": "e62000b25a6a9d9e4ee1c34e28279c8c786d19d238b167326cabac0f8f88e08d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\axial-uterine-fundus-tubal-ostia.json",
+      "sha256": "9f66e3f7279bcb07cb1203e3a26d03a9bc55842ed1af53141f6483868f3f8726"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\coronal-uterus-fallopian-tubes-ovaries.json",
+      "sha256": "c3511b856cb6f2db7f6e848d7658cad2cc7135d241a3dad350c0b3bad9e95b4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\midsagittal-uterocervical-vaginal-fornix.json",
+      "sha256": "fe242c1d583ddcde28c91c2e6316504fda2d6bcde317a9d823814041cf2b036f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\offset-axial-endocervical-lumen.json",
+      "sha256": "fe3013e4976b33b231cee86d03f069f22a5aa929b1f747c5a422115c1b3a7306"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\offset-axial-endometrial-lumen-body.json",
+      "sha256": "30dd0dd647d2e2921b89e985593b81ae1bf85215db78bd7acedbaccb20f6baa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\offset-axial-vaginal-lumen.json",
+      "sha256": "ea2ad17c5eef9828ddc643534bf515aa1fadfcea408b035ad4fb8cbfc50ecc15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\offset-sagittal-left-ampullary-cross-section.json",
+      "sha256": "f5fb61d65d5ff523867307791c2a673eb486595bd31c2beef80765b18a1b7bf2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\export\\sections\\offset-sagittal-right-ampullary-cross-section.json",
+      "sha256": "f33b3f59735281aeec2ae2282f29aaa21d02859601632049a09ff965a9cead3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.n3",
+      "sha256": "0f587664c10635c3f8ee35d03e677a9c8e74fc552a0a02a5991904562fdebb94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.q42",
+      "sha256": "217b031f389bef4066a9da6aabdbea105abf4ad0f0925f034c151916be55ef1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.q42-0.log",
+      "sha256": "e7e76722779179b7de2662074c87f064aa2b00fe4c9d0f92df128cf9fe97e703"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.q42-1.log",
+      "sha256": "3067cb3f74796f7445a53576753a54d59eb45e9c79118698f1dc379f5ac67309"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.q42-2.log",
+      "sha256": "ba9f543b9e7b7d65dfc88532303f63413b4cf83eb6ca4c1411122c0764cd2da9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.q42.log",
+      "sha256": "216bd63218160ea8abd4e0eb2c83b3d14b2faac5b324b491c734f3d2006fbc93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.shacl.ttl",
+      "sha256": "6dd25c7ab0e88327556ced90242689035e027b6fb638d635074735c8e222749f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\element.shex",
+      "sha256": "b5c046e3698f5d2e237bdf72c6bf4241b8a4a2ecfb1f247bca906254621adb77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42",
+      "sha256": "69e2c82c5f88e33faafedcc1458f3c965edd794bc90bf41d7cfd2c835ae19ddc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42-0.log",
+      "sha256": "f1d92689dd1af1622fbe1a2f8f624b6c8aa62dbe3e0291588f816b8d2454ae1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42-1.log",
+      "sha256": "ace84bdf73b836403412668b0b8f117bd5a3561a32af4a474705451a3bf6a841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42-2.log",
+      "sha256": "4de6dc001ddf28f09210247fb9c75e143eb88701feefdf5d991ac792865e1730"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\female-uterus-cervix-vaginal-fornices-bilateral-fallopian-tubes-fimbriae-and-ovaries-broad-ligament-skl2.q42.log",
+      "sha256": "3b45421313c93586fbd169d13630c84284e3a692fc919bd5fd9cbeb554347e4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\FMA-uterus.log",
+      "sha256": "ad3d3aeb9041d1258bab191621c51a27a6ed5afde55b374496b7a623300a62f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\manifest.q42.yaml",
+      "sha256": "e79e9e8e81df9564ba189433c413ab5de690a94e678ff7dc572739506cac1327"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\rules.n3",
+      "sha256": "0b6d5b3e65795eac1a4dcc75638996165ce9dc7e7a5a8b3ab65cbaf5974cb955"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\semantics\\uberon-uterus.log",
+      "sha256": "4975da06a6d5f399128d9dced7ba3f667c55181c601fedb265405304f6d20f64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\source.vibe",
+      "sha256": "b799095621183d1d91b253f904152d97ff1c061bdb884c257e1635f1c2e65d1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\produce.log",
+      "sha256": "592c1d4e7cea952809e970f0e7e38916943e7d761b0e718a906f288ca4cf5bfe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\reopen.log",
+      "sha256": "cbfe1990ff1f528943b9e9c1cbab45cf716ce8b452c991c5da5e1c9ae46b3c52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-female-uterus-tubes-ovaries-r2\\canonical\\verify.log",
+      "sha256": "113c68e98467d9c48f8fcb600acd39897a3987c87078327fab15da51799b4cff"
+    }
+  ]
+}
